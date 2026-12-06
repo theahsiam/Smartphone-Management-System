@@ -28,6 +28,7 @@ redesigned into a smartphone management tool.
 - [Troubleshooting](#troubleshooting)
 - [Roadmap](#roadmap)
 - [License](#license)
+- [Author](#author)
 
 ---
 
@@ -121,34 +122,18 @@ flowchart LR
 
 ## Screenshots
 
-> The image files live in the [`screenshots/`](screenshots/) folder. See
-> [`screenshots/README.md`](screenshots/README.md) for the exact file names and
-> how to capture them. Until the PNG files are added, the images below show as
-> broken links.
+### Login and registration
 
-### Login
+| Login | Create an account |
+| :---: | :---: |
+| ![Login screen](screenshots/01-login.png) | ![Registration screen](screenshots/02-register.png) |
 
-![Login screen](screenshots/01-login.png)
+### Smartphone Management window
 
-### Create an account
-
-![Registration screen](screenshots/02-register.png)
-
-### Smartphone list
+All smartphones are listed in the grid on the right. The form on the left adds,
+updates and deletes them.
 
 ![Smartphone Management System main window](screenshots/03-smartphone-list.png)
-
-### Adding a smartphone
-
-![Adding a new smartphone](screenshots/04-add-smartphone.png)
-
-### Editing and deleting
-
-![Editing and deleting a smartphone](screenshots/05-edit-delete.png)
-
-### Database table
-
-![dbo.Smartphones table in SQL Server](screenshots/06-database.png)
 
 ## Database
 
@@ -321,8 +306,7 @@ Smartphone-Management-System/
 ├── database/
 │   ├── schema.sql                   # Creates SmartphoneDB and dbo.Smartphones
 │   └── sample-data.sql              # Optional demo phones
-├── screenshots/
-│   └── README.md                    # Which PNG files to add here
+├── screenshots/                     # App screenshots used in this README
 └── src/
     ├── LoginAndRegister/            # Login-first app (.NET Framework 4.7.2)
     │   ├── frmLogin.cs              # Login screen (startup form)
@@ -368,3 +352,7 @@ Ideas for future versions:
 Distributed under the **Apache License 2.0**. See [`LICENSE`](LICENSE). The
 license file came with the original open-source *Login and Register*
 template this project builds on.
+
+## Author
+
+**theahsiam**: [github.com/theahsiam](https://github.com/theahsiam)
