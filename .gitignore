@@ -1,0 +1,66 @@
+# -------------------------------------------------------------------
+# Smartphone Management System - .gitignore
+# C# / WinForms / .NET Framework / Visual Studio / SQL Server
+# -------------------------------------------------------------------
+
+# Build output (Visual Studio recreates these on every build)
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm64/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio / IDE per-user state
+.vs/
+*.suo
+*.user
+*.userosscache
+*.rsuser
+*.sln.docstates
+*.DotSettings.user
+.vscode/
+.idea/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+
+# Local database files and backups
+# (create the database from database/schema.sql instead of committing it)
+*.mdf
+*.ldf
+*.ndf
+*.bak
+
+# Local secrets and machine-specific settings - never commit passwords
+.env
+*.env
+secrets.json
+connectionStrings.config
+*.local.config
+*.pfx
+*.publishsettings
+
+# Archives - this repository stores every file individually, never as a zip
+*.zip
+*.rar
+*.7z
+
+# OS junk
+__MACOSX/
+._*
+.DS_Store
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
