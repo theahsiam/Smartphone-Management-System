@@ -228,7 +228,7 @@ logical only and is not enforced by the database.
 ### 1. Clone the repository
 
 ```powershell
-git clone https://github.com/<your-username>/Smartphone-Management-System.git
+git clone https://github.com/theahsiam/Smartphone-Management-System.git
 cd Smartphone-Management-System
 ```
 
